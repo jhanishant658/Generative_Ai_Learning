@@ -1,10 +1,10 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_groq import ChatGroq
 from dotenv import load_dotenv
 from langchain_core.prompts import PromptTemplate
 load_dotenv()
 
 
-chatModel = ChatGoogleGenerativeAI(model="gemini-3.8-flash")
+chatModel = ChatGroq(model="openai/gpt-oss-20b")
 # Static Prompts 
 output = chatModel.invoke("What is the capital of India")
 print(output.content)
