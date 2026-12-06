@@ -7,6 +7,7 @@ chatModel = ChatGroq(model="openai/gpt-oss-20b")
 json_schema = {
    "title": "ProductDetail",
     "description": "Details of a recommended laptop product.",
+    
     "type": "object",
     "properties": {
         "name": {"type": "string"},
