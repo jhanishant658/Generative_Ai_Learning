@@ -21,6 +21,10 @@ huggingface-hub
 # Environment Variable Management
 python-dotenv
 
-# Machine Learning Utilities
-numpy
-scikit-learn
+# Groq
+langchain_groq
+
+# chroma db
+chromaDB
+# langchain community
+langchain_community
